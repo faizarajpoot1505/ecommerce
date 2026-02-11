@@ -1,0 +1,26 @@
+
+
+<br><br>
+<h1 style="text-align:center;">All Products</h1>
+
+<div style="width: 70%; margin: auto;">
+
+{% for product in products %}
+    <div style="
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+    ">
+        <h3 style="margin: 0;">
+            <a href="{% url 'product_detail' product.id %}" style="text-decoration:none; color:#333;">
+                {{ product.name }}
+            </a>
+        </h3>
+
+        <p style="margin: 5px 0;">Price: {{ product.price }}</p>
+    </div>
+{% endfor %}
+
+</div>

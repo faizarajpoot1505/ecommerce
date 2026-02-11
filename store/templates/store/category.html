@@ -1,0 +1,11 @@
+<h1> Category: {{ category.name }}</h1>
+{% for product in products %}
+    <div>
+        <h3>
+            <a href="{% url 'product_detail' product.id %}">
+                {{ product.name }}
+            </a>
+        </h3>
+        <p>Price: {{ product.price }}</p>
+    </div>
+{% endfor %}
